@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NETRA | Operator Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <!-- Left Branding Panel -->
+    <section class="brand-panel">
+      <div class="badge">
+        <span class="pulse"></span>
+        <span>NETRA TELEMETRY NETWORK</span>
+      </div>
+
+      <h1>Command the fleet.<br /><span>One secure ID.</span></h1>
+      <p class="lead">
+        Register your operator credentials to access live rover telemetry,
+        campus route mapping, and autonomous mission logs.
+      </p>
+
+      <div class="feature-stack">
+        <div class="feature-item">
+          <span class="num">01</span>
+          <div>
+            <h3>Real-Time Diagnostics</h3>
+            <p>Track battery health, thermal load, and ultrasonic sensors.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="num">02</span>
+          <div>
+            <h3>Encrypted Access</h3>
+            <p>Role-verified operator sessions across campus checkpoints.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="num">03</span>
+          <div>
+            <h3>Mission Replay</h3>
+            <p>Inspect historical patrol paths and sensor logs anytime.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="panel-footer">AUTONOMOUS CAMPUS ROVER SYSTEM • v4.0</footer>
+    </section>
+
+    <!-- Right Form Panel -->
+    <section class="form-panel">
+      <div class="form-header">
+        <h2>Create Account</h2>
+        <p>Complete all fields below to activate operator access.</p>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <!-- Username -->
+        <div class="field-group" id="group-username">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            placeholder="e.g. amrit_rover01"
+            autocomplete="off"
+          />
+          <small class="msg" id="msg-username">At least 3 characters (letters, numbers, _)</small>
+        </div>
+
+        <!-- Email -->
+        <div class="field-group" id="group-email">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="operator@netra.io"
+            autocomplete="off"
+          />
+          <small class="msg" id="msg-email">Enter a valid email address</small>
+        </div>
+
+        <!-- Password -->
+        <div class="field-group" id="group-password">
+          <div class="label-row">
+            <label for="password">Password</label>
+            <button type="button" class="toggle-btn" id="togglePass">Show</button>
+          </div>
+          <input
+            type="password"
+            id="password"
+            placeholder="Create a strong password"
+          />
+          <div class="strength-bar">
+            <div class="strength-fill" id="strengthFill"></div>
+          </div>
+          <ul class="rules" id="passRules">
+            <li id="rule-len">At least 8 characters</li>
+            <li id="rule-upper">One uppercase letter (A-Z)</li>
+            <li id="rule-num">One number (0-9)</li>
+            <li id="rule-spec">One special symbol (!@#$...)</li>
+          </ul>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="field-group" id="group-confirm">
+          <label for="confirmPassword">Confirm Password</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Re-enter your password"
+          />
+          <small class="msg" id="msg-confirm">Must match the password above</small>
+        </div>
+
+        <button type="submit" class="submit-btn">Register Operator →</button>
+
+        <div class="success-banner" id="successBanner">
+          Account verified! Operator profile registered successfully.
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
